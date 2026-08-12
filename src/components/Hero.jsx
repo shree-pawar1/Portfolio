@@ -61,15 +61,15 @@ export const Hero = ({ onOpenShowreel }) => {
 
             {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-4 pt-4">
-              <button
-                onClick={onOpenShowreel}
+              <a
+                href="#work"
                 className="group relative inline-flex items-center gap-3 px-8 py-4 text-xs font-bold tracking-widest uppercase text-black bg-gold-400 rounded-full overflow-hidden transition-all duration-300 hover:bg-white hover:shadow-[0_0_35px_rgba(212,175,55,0.4)] cursor-pointer"
               >
                 <div className="w-7 h-7 rounded-full bg-black/20 flex items-center justify-center transition-transform group-hover:scale-110">
                   <Play className="w-3.5 h-3.5 fill-black text-black ml-0.5" />
                 </div>
                 <span>WATCH SHOWREEL</span>
-              </button>
+              </a>
 
               <a
                 href={profile.instagram.url}

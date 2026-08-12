@@ -14,16 +14,11 @@ export const profile = {
   supportingText: "Short-form editor specializing in fashion, lifestyle, motion graphics and social-first content.",
 
   // Contact Information
-  email: "lowkyism.edits@gmail.com",
+  email: "shrinivaspawar418@gmail.com",
 
   instagram: {
     username: "@lowkyism",
     url: "https://instagram.com/lowkyism"
-  },
-
-  whatsapp: {
-    number: "+91 98765 43210",
-    url: "https://wa.me/919876543210?text=Hi%20Shrinivas,%20I'd%20like%20to%20discuss%20a%20video%20editing%20project."
   },
 
   // 🎬 REAL MAIN SHOWREEL VIDEO FILE:
@@ -36,7 +31,6 @@ export const profile = {
 
   // Software actually used
   software: [
-    { name: "Premiere Pro", level: "Primary NLE", icon: "Film" },
     { name: "After Effects", level: "Motion Graphics & VFX", icon: "Sparkles" },
     { name: "DaVinci Resolve", level: "Color Grading", icon: "Palette" },
     { name: "Photoshop", level: "Design & Assets", icon: "Image" },

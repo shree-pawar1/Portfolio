@@ -6,12 +6,13 @@ import { Film, Filter, Sparkles } from 'lucide-react';
 export const Showreel = ({ onSelectProject }) => {
   const [activeCategory, setActiveCategory] = useState('ALL');
 
-  const filteredProjects = activeCategory === 'ALL'
+  const filteredProjects = (activeCategory === 'ALL' || activeCategory.toUpperCase() === 'ALL REELS')
     ? projects
-    : projects.filter(p => p.category.toUpperCase() === activeCategory.toUpperCase());
+    : projects.filter(p => p.category && p.category.trim().toUpperCase() === activeCategory.trim().toUpperCase());
 
   return (
     <section id="work" className="py-28 bg-[#070709] relative border-t border-white/5">
+      <div id="portfolio" />
       {/* Background Decorative Lighting */}
       <div className="absolute top-1/3 left-0 w-96 h-96 bg-gold-400/5 rounded-full blur-[150px] pointer-events-none" />
 
@@ -60,7 +61,7 @@ export const Showreel = ({ onSelectProject }) => {
                 key={project.id}
                 project={project}
                 onSelect={onSelectProject}
-                isFeatured={project.featured && activeCategory === 'ALL'}
+                isFeatured={false}
               />
             ))}
           </div>

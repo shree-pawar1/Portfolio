@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, MessageCircle, Instagram, ArrowUpRight, Send, MapPin } from 'lucide-react';
+import { Mail, Instagram, ArrowUpRight, Send, MapPin } from 'lucide-react';
 import { profile } from '../data/profile';
 
 export const Contact = () => {
@@ -46,20 +46,6 @@ export const Contact = () => {
               <span>EMAIL ME</span>
               <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
-
-            {/* WhatsApp Button */}
-            {profile.whatsapp.url && (
-              <a
-                href={profile.whatsapp.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-3 px-8 py-4 text-xs font-bold tracking-widest uppercase text-slate-200 bg-white/5 border border-white/10 rounded-full hover:bg-white/10 hover:border-gold-400/50 hover:text-white transition-all duration-300"
-              >
-                <MessageCircle className="w-4 h-4 text-emerald-400" />
-                <span>WHATSAPP</span>
-                <ArrowUpRight className="w-4 h-4 text-gold-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-            )}
 
             {/* Instagram Button */}
             <a

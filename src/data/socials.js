@@ -24,14 +24,6 @@ export const socials = [
     primary: true
   },
   {
-    id: "whatsapp",
-    name: "WhatsApp",
-    username: "Direct Chat",
-    url: profile.whatsapp.url,
-    icon: "MessageCircle",
-    primary: true
-  },
-  {
     id: "youtube",
     name: "YouTube",
     username: "", // Fill if available, e.g. "Shrinivas Pawar"

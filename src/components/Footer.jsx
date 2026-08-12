@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Instagram, Mail, MessageCircle } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 import { profile } from '../data/profile';
 import { getActiveSocials } from '../data/socials';
 
